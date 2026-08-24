@@ -4,6 +4,9 @@ Interactive Tableau dashboard analyzing Airbnb listing competition and pricing t
 
 View the live interactive dashboard on Tableau Public → **https://public.tableau.com/shared/4W9QM85PR?:display_count=n&:origin=viz_share_link**
 
+<img width="1373" height="858" alt="Screenshot 2026-08-24 at 3 36 56 AM" src="https://github.com/user-attachments/assets/8590a0fb-53d3-4757-8c96-4db9b8187ea4" />
+
+
 **Project Overview**
 
 **Goal:** Narrow down which NYC borough (and neighborhood) offers the best balance of investment opportunity and manageable competition for a new Airbnb host.
